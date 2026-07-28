@@ -1,0 +1,14 @@
+# Node/React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Python/FastAPI
+backend/__pycache__/
+backend/venv/
+backend/env/
+*.pyc
+
+# Optional: Ignore dataset and models if they are larger than 100MB
+# backend/dataset/*.csv
+# backend/models/*.pkl
